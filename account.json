@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:46:05Z",
+ "updated": "2026-12-07T20:51:06Z",
  "account": {
   "broker": "Fusion Markets",
   "type": "Demo",
@@ -9,7 +9,7 @@
  },
  "summary": {
   "balance": 5019.36,
-  "equity": 5026.43,
+  "equity": 5027.61,
   "deposits": 5000.0,
   "withdrawals": 0.0,
   "net_profit": 19.36,
@@ -5521,9 +5521,9 @@
    5029.49
   ],
   [
-   "2026-12-07T20:46:05Z",
+   "2026-12-07T20:51:06Z",
    5019.36,
-   5026.43
+   5027.61
   ]
  ],
  "daily": [
@@ -5680,7 +5680,7 @@
    "open_price": 3786.03,
    "sl": 3818.35,
    "open_time": "2026-12-07T08:10:26Z",
-   "profit": 7.07
+   "profit": 8.25
   }
  ],
  "history": [
