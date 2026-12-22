@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:53:56Z",
+ "updated": "2026-12-22T20:58:57Z",
  "account": {
   "broker": "Fusion Markets",
   "type": "Demo",
@@ -8,16 +8,16 @@
   "started": "2026-10-02"
  },
  "summary": {
-  "balance": 5078.24,
-  "equity": 5065.74,
+  "balance": 5051.33,
+  "equity": 5064.29,
   "deposits": 5000.0,
   "withdrawals": 0.0,
-  "net_profit": 78.24,
-  "gain_pct": 1.56,
-  "win_rate": 49.0,
-  "trades": 100,
+  "net_profit": 51.33,
+  "gain_pct": 1.03,
+  "win_rate": 48.5,
+  "trades": 101,
   "max_drawdown_pct": 12.34,
-  "profit_factor": 1.06
+  "profit_factor": 1.04
  },
  "equity_curve": [
   [
@@ -6771,9 +6771,14 @@
    5077.5
   ],
   [
-   "2026-12-22T20:53:56Z",
-   5078.24,
-   5065.74
+   "2026-12-22T20:57:13Z",
+   5055.65,
+   5055.65
+  ],
+  [
+   "2026-12-22T20:58:57Z",
+   5051.33,
+   5064.29
   ]
  ],
  "daily": [
@@ -6956,6 +6961,10 @@
   [
    "2026-12-21",
    35.3
+  ],
+  [
+   "2026-12-22",
+   -26.96
   ]
  ],
  "open": [
@@ -6966,16 +6975,7 @@
    "open_price": 3605.57,
    "sl": 3623.96,
    "open_time": "2026-12-22T14:44:03Z",
-   "profit": 12.56
-  },
-  {
-   "engine": "Beta",
-   "side": "sell",
-   "lots": 0.02,
-   "open_price": 3586.76,
-   "sl": 3600.19,
-   "open_time": "2026-12-22T17:30:00Z",
-   "profit": -25.06
+   "profit": 12.96
   }
  ],
  "history": [
@@ -9049,6 +9049,27 @@
    "mae_pips": -54.9,
    "peak_at": "2026-12-21T14:31:00Z",
    "stop_r": 1.88
+  },
+  {
+   "engine": "Beta",
+   "side": "sell",
+   "lots": 0.02,
+   "open_time": "2026-12-22T17:30:00Z",
+   "close_time": "2026-12-22T20:57:13Z",
+   "open_price": 3586.76,
+   "close_price": 3600.19,
+   "profit": -26.96,
+   "exit_reason": "stop",
+   "result_r": -1.0,
+   "risk_usd": 26.86,
+   "mfe_r": 0.08,
+   "mae_r": -1.0,
+   "mfe_usd": 2.22,
+   "mae_usd": -26.8,
+   "mfe_pips": 11.1,
+   "mae_pips": -134.0,
+   "peak_at": "2026-12-22T17:36:00Z",
+   "stop_r": -1.0
   }
  ]
 }
